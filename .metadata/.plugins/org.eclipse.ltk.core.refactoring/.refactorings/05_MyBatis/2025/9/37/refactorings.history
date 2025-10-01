@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;05_MyBatis/resource/member-mapper2.xml&apos; to &apos;board-mapper.xml&apos;" description="Rename resource &apos;member-mapper2.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="resource/member-mapper2.xml" name="board-mapper.xml" stamp="1757298279449" updateReferences="true"/>
+</session>

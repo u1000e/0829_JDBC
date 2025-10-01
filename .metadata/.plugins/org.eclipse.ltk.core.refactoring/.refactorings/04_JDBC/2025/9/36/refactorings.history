@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Move &apos;driver.properties&apos; to &apos;resources&apos;" description="Move &apos;driver.properties&apos; to &apos;resources&apos;" destination="resources" element1="driver.properties" flags="7" id="org.eclipse.ltk.core.refactoring.move.resources" resources="1" stamp="1756948736444" updateReferences="true"/>&#x0A;<refactoring comment="Move &apos;member-mapper.xml&apos; to &apos;resources&apos;" description="Move &apos;member-mapper.xml&apos; to &apos;resources&apos;" destination="resources" element1="member-mapper.xml" flags="7" id="org.eclipse.ltk.core.refactoring.move.resources" resources="1" stamp="1756951603876" updateReferences="true"/>
+</session>

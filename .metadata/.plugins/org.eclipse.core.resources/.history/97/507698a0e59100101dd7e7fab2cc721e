@@ -1,0 +1,9 @@
+package com.kh.javascript;
+
+public class Div {
+	
+	public String id;
+	public String className;
+	public String tagName;
+
+}
